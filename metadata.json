@@ -1,0 +1,6 @@
+{
+  "name": "Comeback 27",
+  "description": "A personal discipline workspace for your 2027 comeback with focus areas, daily routines, a strict 60-minute trading timer, habit streaks, and quick notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
